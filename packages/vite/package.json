@@ -86,7 +86,7 @@
   "//": "READ CONTRIBUTING.md to understand what to put under deps vs. devDeps!",
   "dependencies": {
     "esbuild": "^0.24.0",
-    "postcss": "^8.4.49",
+    "postcss": "^8.5.18",
     "rollup": "^4.23.0"
   },
   "optionalDependencies": {
